@@ -1,0 +1,211 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "nombre": "Anillo de Compromiso Solitario",
+      "categoria": "anillos",
+      "subcategoria": "compromiso",
+      "precio": 3200000,
+      "descripcion": "Elegante anillo solitario en oro blanco 18k con diamante redondo de 1.2 quilates. Diseño clásico y atemporal que simboliza el amor eterno.",
+      "imagen": "/images/anillo-solitario-diamante.jpg",
+      "imagenes": [
+        "/images/anillo-solitario-1.jpg",
+        "/images/anillo-solitario-2.jpg",
+        "/images/anillo-solitario-3.jpg"
+      ],
+      "stock": 12,
+      "material": "Oro blanco 18k",
+      "piedras": "Diamante redondo 1.2ct",
+      "calidad": "VS1, Color F",
+      "tallas": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "peso": "4.2g",
+      "garantia": "Garantía de por vida",
+      "destacado": true,
+      "nuevo": false,
+      "promocion": false,
+      "descuento": 0
+    },
+    {
+      "id": 2,
+      "nombre": "Collar Rivière Diamantes",
+      "categoria": "collares",
+      "subcategoria": "diamantes",
+      "precio": 5800000,
+      "descripcion": "Espectacular collar rivière con 47 diamantes graduados en oro blanco 18k. Una pieza de alta joyería que irradia elegancia y sofisticación.",
+      "imagen": "/images/collar-riviere.jpg",
+      "imagenes": [
+        "/images/collar-riviere-1.jpg",
+        "/images/collar-riviere-2.jpg"
+      ],
+      "stock": 3,
+      "material": "Oro blanco 18k",
+      "piedras": "47 diamantes graduados 8.5ct total",
+      "calidad": "VS, Color G-H",
+      "longitud": "42cm",
+      "peso": "18.5g",
+      "garantia": "Garantía de por vida",
+      "destacado": true,
+      "nuevo": true,
+      "promocion": false,
+      "descuento": 0
+    },
+    {
+      "id": 3,
+      "nombre": "Aretes Esmeraldas Colombianas",
+      "categoria": "aretes",
+      "subcategoria": "esmeraldas",
+      "precio": 2400000,
+      "descripcion": "Hermosos aretes con esmeraldas colombianas de Muzo engastadas en oro amarillo 18k con detalles de diamantes.",
+      "imagen": "/images/aretes-esmeraldas.jpg",
+      "imagenes": [
+        "/images/aretes-esmeraldas-1.jpg",
+        "/images/aretes-esmeraldas-2.jpg"
+      ],
+      "stock": 6,
+      "material": "Oro amarillo 18k",
+      "piedras": "Esmeraldas colombianas 2.8ct, Diamantes 0.6ct",
+      "calidad": "Esmeraldas AAA, Diamantes VS",
+      "peso": "8.1g",
+      "garantia": "2 años",
+      "destacado": true,
+      "nuevo": false,
+      "promocion": true,
+      "descuento": 15
+    },
+    {
+      "id": 4,
+      "nombre": "Pulsera Tennis Diamantes",
+      "categoria": "pulseras",
+      "subcategoria": "diamantes",
+      "precio": 4200000,
+      "descripcion": "Clásica pulsera tennis con 42 diamantes redondos engastados en oro blanco 18k. Perfecto equilibrio entre elegancia y versatilidad.",
+      "imagen": "/images/pulsera-tennis.jpg",
+      "imagenes": [
+        "/images/pulsera-tennis-1.jpg",
+        "/images/pulsera-tennis-2.jpg"
+      ],
+      "stock": 8,
+      "material": "Oro blanco 18k",
+      "piedras": "42 diamantes redondos 4.2ct total",
+      "calidad": "VS1-VS2, Color F-G",
+      "longitud": "18cm",
+      "peso": "12.3g",
+      "garantia": "Garantía de por vida",
+      "destacado": false,
+      "nuevo": false,
+      "promocion": false,
+      "descuento": 0
+    },
+    {
+      "id": 5,
+      "nombre": "Reloj para Dama Oro y Diamantes",
+      "categoria": "relojes",
+      "subcategoria": "dama",
+      "precio": 3800000,
+      "descripcion": "Elegante reloj suizo para dama con caja de oro amarillo 18k, esfera madreperla y bisel engastado con diamantes.",
+      "imagen": "/images/reloj-dama-oro.jpg",
+      "imagenes": [
+        "/images/reloj-dama-1.jpg",
+        "/images/reloj-dama-2.jpg",
+        "/images/reloj-dama-3.jpg"
+      ],
+      "stock": 4,
+      "material": "Oro amarillo 18k, Correa de piel",
+      "piedras": "32 diamantes en bisel 0.8ct",
+      "movimiento": "Cuarzo suizo",
+      "resistencia": "30m resistente al agua",
+      "garantia": "2 años internacional",
+      "destacado": false,
+      "nuevo": true,
+      "promocion": false,
+      "descuento": 0
+    },
+    {
+      "id": 6,
+      "nombre": "Conjunto Perlas Tahití",
+      "categoria": "conjuntos",
+      "subcategoria": "perlas",
+      "precio": 2800000,
+      "descripcion": "Sofisticado conjunto de collar y aretes con perlas de Tahití de 11-12mm con broche y engastes de oro blanco 18k.",
+      "imagen": "/images/conjunto-perlas-tahiti.jpg",
+      "imagenes": [
+        "/images/conjunto-perlas-1.jpg",
+        "/images/conjunto-perlas-2.jpg"
+      ],
+      "stock": 5,
+      "material": "Oro blanco 18k",
+      "piedras": "Perlas de Tahití 11-12mm",
+      "calidad": "AAA+ luster excepcional",
+      "incluye": "Collar 45cm y aretes",
+      "garantia": "1 año",
+      "destacado": true,
+      "nuevo": false,
+      "promocion": false,
+      "descuento": 0
+    },
+    {
+      "id": 7,
+      "nombre": "Anillo Cocktail Zafiro",
+      "categoria": "anillos",
+      "subcategoria": "zafiros",
+      "precio": 2100000,
+      "descripcion": "Impresionante anillo cocktail con zafiro azul de Ceilán de 4.5 quilates rodeado de diamantes en oro blanco 18k.",
+      "imagen": "/images/anillo-zafiro.jpg",
+      "imagenes": [
+        "/images/anillo-zafiro-1.jpg",
+        "/images/anillo-zafiro-2.jpg"
+      ],
+      "stock": 3,
+      "material": "Oro blanco 18k",
+      "piedras": "Zafiro azul 4.5ct, Diamantes 1.2ct",
+      "calidad": "Zafiro AAA sin tratamiento",
+      "tallas": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "peso": "9.8g",
+      "garantia": "Garantía de por vida",
+      "destacado": false,
+      "nuevo": false,
+      "promocion": true,
+      "descuento": 20
+    },
+    {
+      "id": 8,
+      "nombre": "Cadena Cubana Oro Macizo",
+      "categoria": "cadenas",
+      "subcategoria": "hombre",
+      "precio": 1800000,
+      "descripcion": "Imponente cadena cubana de 8mm en oro amarillo 18k macizo. Perfecta para el hombre moderno que aprecia el lujo.",
+      "imagen": "/images/cadena-cubana.jpg",
+      "imagenes": [
+        "/images/cadena-cubana-1.jpg",
+        "/images/cadena-cubana-2.jpg"
+      ],
+      "stock": 10,
+      "material": "Oro amarillo 18k macizo",
+      "ancho": "8mm",
+      "longitudes": [
+        "50cm",
+        "55cm",
+        "60cm"
+      ],
+      "peso": "45-65g según longitud",
+      "garantia": "Garantía de por vida",
+      "destacado": false,
+      "nuevo": false,
+      "promocion": false,
+      "descuento": 0
+    }
+  ],
+  "whatsappNumber": "573242821055",
+  "lastUpdate": "2025-08-10T16:51:26.124Z"
+}

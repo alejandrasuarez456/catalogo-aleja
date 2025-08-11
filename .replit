@@ -1,0 +1,24 @@
+modules = ["web", "nodejs-16"]
+run = "npm run dev"
+
+[nix]
+channel = "stable-25_05"
+
+[deployment]
+run = ["sh", "-c", "node server.js"]
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[workflows]
+runButton = "Servidor TRENDY"
+
+[[workflows.workflow]]
+name = "Servidor TRENDY"
+author = 46244145
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm run dev"
